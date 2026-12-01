@@ -139,6 +139,6 @@ awaitable and performs the same runtime argument validation.
 * `@rest_docs_from_typing`
 * `@numpy_docs_from_typing`
 
-## Support me
+## You want to support me
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Donate-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/FEisenmenger)

@@ -1,12 +1,5 @@
-#!/usr/bin/env python3
-"""
-@created: 09.07.20
-@author: felix
-"""
-
-from collections.abc import Callable
 from functools import partial
-from typing import Any
+from typing import Any, Callable
 
 from strongtyping.strong_typing import match_typing
 
