@@ -114,7 +114,7 @@ jobs:
         uses: pypa/cibuildwheel@v3.4.1
         env:
           CIBW_BUILD_FRONTEND: "uv"
-          CIBW_BUILD: "cp${{ needs.setup.outputs.python-short }}-*"
+      #          CIBW_BUILD: "cp${{ needs.setup.outputs.python-short }}-*"
 
       - name: Upload wheels
         uses: actions/upload-artifact@v4

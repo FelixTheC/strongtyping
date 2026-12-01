@@ -1,16 +1,16 @@
 [project]
 name = "strongtyping"
-version = "3.14.5"
+version = "3.13.11"
 authors = [
     { name = "FelixTheC" },
 ]
 description = "Decorator which checks whether the function is called with the correct type of parameters"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.13"
 
 dependencies = [
-    "ujson>=6.0.0",
-    "librt>=0.16.0",
+    "ujson==6.1.0",
+    "librt==0.17.0",
     "typing-extensions>=4.16.0",
 ]
 classifiers = [
@@ -52,12 +52,12 @@ include-package-data = true
 [dependency-groups]
 dev = [
     "mypy[mypyc]>=1.20.1",
-    "pytest>=9.0.3",
+    "pytest==9.2.0",
     "pytest-cov>=7.1.0",
     "black>=24.0.0",
     "isort>=5.13.0",
     "ruff>=0.3.0",
-    "cibuildwheel>=3.4.1",
+    "cibuildwheel==4.3.5",
     "pyyaml>=6.0.3",
     "tox>=4.53.1",
     "pytest-asyncio>=1.4.0",
@@ -77,10 +77,9 @@ mypy_path = "src"
 exclude = ['^tests/']
 
 [tool.cibuildwheel]
-build = "cp313-* cp314-* cp315-*"
+build = "cp313-* cp314-*"
 skip = "pp* *musllinux*"
 test-skip = "*"
-#before-build = "python -m pip install --upgrade pip setuptools wheel mypy librt"
 
 [tool.cibuildwheel.linux]
 archs = ["x86_64"]

@@ -17,7 +17,7 @@
 <p>Decorator which <b>checks at Runtime</b> whether the function is called with the correct type of parameters.<br> 
 And <b><em>raises</em> TypeMisMatch</b> if the used parameters in a function call where invalid.</p>
 
-# This is the release for Python-3.14 and above
+# This is the release for Python-3.13 and above
 
 - If you need a different version please checkout the release Tags 2.\*.*
 
@@ -67,7 +67,5 @@ pytest tests/test_skills.py
 ## [Docs are available on 'readthedocs'](https://strongtyping.readthedocs.io/en/latest/#the-solution)
 
 ---
-
-## You want to support me
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Donate-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/FEisenmenger)
