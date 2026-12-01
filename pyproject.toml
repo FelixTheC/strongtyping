@@ -11,8 +11,7 @@ requires-python = ">=3.14"
 dependencies = [
     "ujson==6.1.0",
     "librt==0.17.0",
-    "typing-extensions>=4.16.0",
-    "pytest==9.2.0",
+    "typing-extensions==4.16.0",
 ]
 classifiers = [
     "License :: OSI Approved :: MIT License",
@@ -53,15 +52,13 @@ include-package-data = true
 [dependency-groups]
 dev = [
     "mypy[mypyc]>=1.20.1",
-    "pytest>=9.0.3",
-    "pytest-cov>=7.1.0",
-    "black>=24.0.0",
-    "isort>=5.13.0",
-    "ruff>=0.3.0",
+    "pytest==9.2.0",
+    "pytest-cov==7.1.0",
+    "ruff==0.17.6",
     "cibuildwheel==4.3.5",
-    "pyyaml>=6.0.3",
-    "tox>=4.53.1",
-    "pytest-asyncio>=1.4.0",
+    "pyyaml==6.0.4",
+    "tox==4.67.18",
+    "pytest-asyncio==2.0.0a1",
 ]
 
 # --- TOOL CONFIGS ---
