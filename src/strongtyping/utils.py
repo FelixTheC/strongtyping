@@ -67,7 +67,7 @@ def get_severity_level(severity_: str | SeverityLevel) -> int:
         _level = os.environ.get("ST_SEVERITY", "1")
         try:
             return int(_level)
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             level = SEVERITY_CONFIG.get(_level, SeverityLevel.ENABLED)
             return level.value
     else:

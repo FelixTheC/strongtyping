@@ -93,7 +93,7 @@ def checking_typing_dict(arg: Any, possible_types: Any, *args: Any, **kwargs: An
         return True
     try:
         key, val = possible_types
-    except (ValueError, TypeError):
+    except ValueError, TypeError:
         return isinstance(arg, dict)
     else:
         try:
@@ -463,7 +463,7 @@ def check_type(argument: Any, type_of: Any, mro: bool = False, **kwargs: Any) ->
         else:
             try:
                 is_instance = isinstance(argument, type_of) or argument == type_of
-            except (TypeError, AttributeError):
+            except TypeError, AttributeError:
                 if callable(type_of):
                     return type_of(argument) is not None
                 return isinstance(argument, type_of._subs_tree()[1:])
