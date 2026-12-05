@@ -66,7 +66,7 @@ dev = [
 # --- TOOL CONFIGS ---
 [tool.ruff]
 line-length = 100
-target-version = "py313"
+target-version = "py314"
 src = ["src"]
 exclude = ["src/strongtyping/tests"]
 

@@ -1,11 +1,10 @@
 import logging
 import os
+from _ctypes import sizeof
 from collections.abc import Callable, Mapping, Sequence
 from string import Template
 from types import MethodType
 from typing import Any, ParamSpec, TypeVar
-
-from _ctypes import sizeof
 
 from strongtyping.config import SeverityLevel
 

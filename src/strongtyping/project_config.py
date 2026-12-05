@@ -1,15 +1,14 @@
+import tomllib
 from pathlib import Path
 from types import ModuleType
 from typing import Any
-
-import tomllib
 
 
 class Config:
     pyproject_toml_path: Path | None
     pyproject_toml: dict[str, Any] | None
 
-    __slots__ = ("pyproject_toml_path", "pyproject_toml")
+    __slots__ = ("pyproject_toml", "pyproject_toml_path")
 
     def __init__(self) -> None:
         self.pyproject_toml_path = None

@@ -1,5 +1,4 @@
 __all__ = [
-    "utils.py",
     "cached_dict",
     "cached_set",
     "docstring_typing",
@@ -9,6 +8,7 @@ __all__ = [
     "strong_typing",
     "strong_typing_utils",
     "type_namedtuple",
+    "utils.py",
 ]
 
 from strongtyping.project_config import Config

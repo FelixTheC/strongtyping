@@ -9,7 +9,7 @@ class CachedDict(dict[Any, Any]):
 
     order: deque[Any]
 
-    def __init__(self: "CachedDict", memory_limit: float = 1, *args: Any, **kwargs: Any) -> None:
+    def __init__(self: CachedDict, memory_limit: float = 1, *args: Any, **kwargs: Any) -> None:
         """
         :param memory_limit: in MB
         """
@@ -17,7 +17,7 @@ class CachedDict(dict[Any, Any]):
         self.max_size = memory_limit
         self.order = deque()
 
-    def __setitem__(self: "CachedDict", key: Any, value: Any) -> None:
+    def __setitem__(self: CachedDict, key: Any, value: Any) -> None:
         if key not in self:
             if len(self) >= self.max_size:
                 oldest = self.order.popleft()
