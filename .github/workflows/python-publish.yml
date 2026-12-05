@@ -78,10 +78,20 @@ jobs:
           python-version: ${{ needs.setup.outputs.python-version }}
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v5
+        uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b
 
       - name: Build sdist
         run: uv build --sdist
+
+      - name: Scan project with Trivy
+        uses: aquasecurity/trivy-action@v0.36.0
+        with:
+          scan-type: 'fs'
+          scan-ref: './dist'
+          scanners: 'vuln,secret'
+          severity: 'HIGH,CRITICAL'
+          exit-code: '1'
+          ignore-unfixed: true
 
       - name: Upload sdist
         uses: actions/upload-artifact@v4
@@ -108,13 +118,23 @@ jobs:
           python-version: ${{ needs.setup.outputs.python-version }}
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v5
+        uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b
 
       - name: Build wheels via cibuildwheel
         uses: pypa/cibuildwheel@v3.4.1
         env:
           CIBW_BUILD_FRONTEND: "uv"
           CIBW_BUILD: "cp${{ needs.setup.outputs.python-short }}-*"
+
+      - name: Scan project with Trivy
+        uses: aquasecurity/trivy-action@v0.36.0
+        with:
+          scan-type: 'fs'
+          scan-ref: './wheelhouse'
+          scanners: 'vuln,secret'
+          severity: 'HIGH,CRITICAL'
+          exit-code: '1'
+          ignore-unfixed: true
 
       - name: Upload wheels
         uses: actions/upload-artifact@v4
