@@ -1,6 +1,6 @@
 [project]
 name = "strongtyping"
-version = "3.14.7"
+version = "3.14.8"
 authors = [
     { name = "FelixTheC" },
 ]
