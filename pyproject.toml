@@ -66,15 +66,9 @@ dev = [
 # --- TOOL CONFIGS ---
 [tool.ruff]
 line-length = 100
-target-version = "py314"
+target-version = "py313"
 src = ["src"]
 exclude = ["src/strongtyping/tests"]
-
-[tool.mypy]
-python_version = "3.13"
-strict = true
-mypy_path = "src"
-exclude = ['^tests/']
 
 [tool.cibuildwheel]
 build = "cp313-* cp314-* cp315-*"

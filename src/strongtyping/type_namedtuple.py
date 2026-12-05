@@ -95,7 +95,7 @@ def typed_namedtuple(
         try:
             _field_types = {k: v for k, v in (x.split(":") for x in _fields)}
             _use_match = False
-        except AttributeError, ValueError:
+        except (AttributeError, ValueError):
             _field_types = {k: v for k, v in _fields}  # type: ignore
             _use_match = True
 

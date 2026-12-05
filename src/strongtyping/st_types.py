@@ -120,7 +120,7 @@ class FrozenType:
         return str(self.required_type.__doc__) if self.required_type.__doc__ else None
 
     @classmethod
-    def cast(cls: Any, instance: Any, origin: Any, new: Any) -> tuple[FrozenType, Any, object]:
+    def cast(cls: Any, instance: Any, origin: Any, new: Any) -> tuple["FrozenType", Any, object]:
         """
         change the type explicit not implicit by accident
         """

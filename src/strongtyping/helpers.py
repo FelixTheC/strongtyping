@@ -18,7 +18,7 @@ def validate_typed_dict(base: type[Any], /, data: dict[Any, Any]) -> bool:
         if callable(base):
             inner(base(**data))
         inner(data)
-    except TypeMismatch, ValidationError:
+    except (TypeMismatch, ValidationError):
         return False
     return True
 
